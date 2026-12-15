@@ -1,5 +1,5 @@
 import { Card, CardContent, CardHeader, CardTitle } from '@/components/ui/card';
-import { API_KEYS } from '@/config/api';
+import { configuredProviders } from '@/config/api';
 
 export function AboutPage() {
   return (
@@ -15,7 +15,7 @@ export function AboutPage() {
         </CardHeader>
         <CardContent className="text-white/70 space-y-2">
           <p>Weatherbit, Tomorrow.io, Visual Crossing, Pirate Weather, Open-Meteo, and NOAA/NWS.</p>
-          <p className="text-xs text-white/50">Keys configured: {Object.keys(API_KEYS).length} providers.</p>
+          <p className="text-xs text-white/50">Active providers: {configuredProviders().length} of 6.</p>
         </CardContent>
       </Card>
     </div>
