@@ -33,7 +33,14 @@ npm run dev
 
 ## API Keys
 
-Add your API keys to `src/config/api.ts`:
+Copy `.env.example` to `.env` and fill in the keys you have (Open-Meteo and
+NOAA/NWS need none). On your host (Vercel, Netlify, etc.) set the same
+`VITE_*` variables. Any provider left unset is skipped.
+
+`npm run typecheck` runs the TypeScript checker; `npm run build` runs it before
+bundling.
+
+Providers that take a key:
 - Weatherbit
 - Tomorrow.io
 - Visual Crossing
