@@ -33,7 +33,10 @@ npm run dev
 
 ## API Keys
 
-Add your API keys to `src/config/api.ts`:
+Copy `.env.example` to `.env` and fill in the keys you have. Never put a key in
+the code: this repo is public. Any provider left unset is skipped.
+
+Providers that take a key:
 - Weatherbit
 - Tomorrow.io
 - Visual Crossing
