@@ -33,8 +33,12 @@ npm run dev
 
 ## API Keys
 
-Copy `.env.example` to `.env` and fill in the keys you have. Never put a key in
-the code: this repo is public. Any provider left unset is skipped.
+Copy `.env.example` to `.env` and fill in the keys you have (Open-Meteo and
+NOAA/NWS need none). On your host (Vercel, Netlify, etc.) set the same
+`VITE_*` variables. Any provider left unset is skipped.
+
+`npm run typecheck` runs the TypeScript checker; `npm run build` runs it before
+bundling.
 
 Providers that take a key:
 - Weatherbit
